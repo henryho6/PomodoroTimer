@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">番茄鐘</string>
+    <string name="notification_channel_name">番茄鐘計時提醒</string>
+    <string name="notification_channel_desc">專注或休息階段結束時發送提醒通知</string>
+</resources>
